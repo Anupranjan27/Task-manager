@@ -5,7 +5,7 @@ dotenv.config();
 
 const { MONGO_USER, MONGO_PASS, MONGO_CLUSTER, MONGO_DB } = process.env;
 
-const uri = `mongodb+srv://${MONGO_USER}:${MONGO_PASS}@${MONGO_CLUSTER}/${MONGO_DB}?retryWrites=true&w=majority`;
+const uri = `mongodb+srv://anup:anupranjan@cluster0.yk8uu1v.mongodb.net/?appName=Cluster0`;
 
 export const connectDB = async () => {
   try {
